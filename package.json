@@ -1,13 +1,13 @@
 {
-  "name": "@algorandfoundation/algokit-utils",
+  "name": "@mrcointreau/algokit-utils-luca-ts",
   "version": "0.1.0",
-  "private": false,
+  "private": true,
   "description": "A set of core Algorand utilities written in TypeScript and released via npm that make it easier to build solutions on Algorand.",
   "author": "Algorand Foundation",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/algorandfoundation/algokit-utils-ts.git"
+    "url": "https://github.com/mrcointreau/algokit-utils-luca-ts.git"
   },
   "engines": {
     "node": ">=22.0"
@@ -44,7 +44,7 @@
     "build:1-compile": "rolldown -c",
     "build:2-copy-pkg-json": "tsx scripts/copy-package-json.ts",
     "build:3-copy-readme": "cpy README.md LICENSE dist",
-    "build:4-fix-readme-links": "replace-in-files --string '(./' --replacement '(https://github.com/algorandfoundation/algokit-utils-ts/blob/main/' dist/README.md",
+    "build:4-fix-readme-links": "replace-in-files --string '(./' --replacement '(https://github.com/mrcointreau/algokit-utils-luca-ts/blob/main/' dist/README.md",
     "test": "vitest run --coverage --passWithNoTests",
     "test:watch": "vitest watch --coverage --passWithNoTests",
     "lint": "eslint ./src/ && npm run lint --workspaces --if-present",
@@ -167,7 +167,8 @@
       [
         "@semantic-release/npm",
         {
-          "pkgRoot": "dist"
+          "pkgRoot": "dist",
+          "npmPublish": false
         }
       ],
       "@semantic-release/github"

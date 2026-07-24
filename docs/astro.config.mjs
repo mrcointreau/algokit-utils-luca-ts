@@ -8,8 +8,8 @@ import sidebarConfig from './sidebar.config.json'
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://algorandfoundation.github.io',
-  base: '/algokit-utils-ts/',
+  site: 'https://mrcointreau.github.io',
+  base: '/algokit-utils-luca-ts/',
   markdown: {
     remarkPlugins: [remarkGithubAlerts, remarkFixIndexUrls],
   },
@@ -22,7 +22,7 @@ export default defineConfig({
         'remark-github-alerts/styles/github-base.css',
       ],
       social: [
-        { icon: 'github', label: 'GitHub', href: 'https://github.com/algorandfoundation/algokit-utils-ts' },
+        { icon: 'github', label: 'GitHub', href: 'https://github.com/mrcointreau/algokit-utils-luca-ts' },
         { icon: 'discord', label: 'Discord', href: 'https://discord.gg/algorand' },
       ],
       plugins: [
